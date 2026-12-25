@@ -7,16 +7,11 @@ ARCH=$(uname -m)
 echo "Installing package dependencies..."
 echo "---------------------------------------------------------------"
 pacman -Syu --noconfirm \
-	flac               \
-	glu                \
 	gvfs               \
 	kvantum            \
 	libepoxy           \
-	libheif            \
 	libsecret          \
 	libsm              \
-	librsvg            \
-	libtiff            \
 	libxkbcommon-x11   \
 	lxqt-qtplugin      \
 	nss                \
@@ -36,9 +31,7 @@ fi
 
 echo "Installing debloated packages..."
 echo "---------------------------------------------------------------"
-get-debloated-pkgs --add-common --prefer-nano \
-	intel-media-driver-mini \
-	ffmpeg-mini
+get-debloated-pkgs --add-common --prefer-nano intel-media-driver-mini
 
 # Comment this out if you need an AUR package
 #make-aur-package PACKAGENAME
