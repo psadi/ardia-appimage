@@ -173,4 +173,3 @@ For any questions or discussions, please open an issue in the repository.
 ## 🙏 Credits
 
 - [Ardia](https://github.com/ardia-browser/ardia) by the Ardia Browser project (GPL-3.0)
-- [pkgforge-dev/TEMPLATE-AppImage](https://github.com/pkgforge-dev/TEMPLATE-AppImage)
