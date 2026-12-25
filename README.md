@@ -25,7 +25,7 @@ This repository provides build scripts to create a Universal AppImage for [Ardia
 
 1. Ardia AppImages are available for both **x86_64** and **aarch64** systems.
 2. Stable builds are repacked from upstream Ardia releases. The CI checks upstream every 6 hours and publishes a new release when a new version is available.
-3. The AppImage is built with [quick-sharun](https://github.com/pkgforge-dev/Anylinux-AppImages/blob/main/useful-tools/quick-sharun.sh) and bundles glibc, GTK3, Qt6 (with theme plugins), NSS, GStreamer/PipeWire/PulseAudio pieces, and debloated Mesa/Vulkan drivers so it does not depend on host libraries.
+3. The AppImage is built with [quick-sharun](https://github.com/pkgforge-dev/Anylinux-AppImages/blob/main/useful-tools/quick-sharun.sh) and bundles glibc, GTK3, Qt6 (with theme plugins), NSS, PipeWire/PulseAudio, and debloated Mesa/Vulkan drivers so it does not depend on host libraries.
 
 ## ⚙️ Installation
 
