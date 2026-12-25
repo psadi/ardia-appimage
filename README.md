@@ -169,7 +169,3 @@ See [TROUBLESHOOTING.md](TROUBLESHOOTING.md) for known issues and fixes.
 Contributions & Bugfixes are welcome. If you like to contribute, please feel free to fork the repository and submit a pull request.
 
 For any questions or discussions, please open an issue in the repository.
-
-## 🙏 Credits
-
-- [Ardia](https://github.com/ardia-browser/ardia) by the Ardia Browser project (GPL-3.0)
